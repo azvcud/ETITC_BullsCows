@@ -1,0 +1,112 @@
+[
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-c",
+      "-Wall",
+      "-Wextra",
+      "-Wshadow",
+      "-Wconversion",
+      "-Wpedantic",
+      "-Werror",
+      "-g",
+      "-fsanitize=address",
+      "-fsanitize=undefined",
+      "-fno-omit-frame-pointer",
+      "-o",
+      "picasyfijas",
+      "main.c"
+    ],
+    "directory": "/home/amirv/GitHub/Colegio8_PicasyFijas",
+    "file": "/home/amirv/GitHub/Colegio8_PicasyFijas/main.c",
+    "output": "/home/amirv/GitHub/Colegio8_PicasyFijas/picasyfijas"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-c",
+      "-Wall",
+      "-Wextra",
+      "-Wshadow",
+      "-Wconversion",
+      "-Wpedantic",
+      "-Werror",
+      "-g",
+      "-fsanitize=address",
+      "-fsanitize=undefined",
+      "-fno-omit-frame-pointer",
+      "-o",
+      "picasyfijas",
+      "BullsCows_Strategy/Bitfield_BullsCows_Strategy.c"
+    ],
+    "directory": "/home/amirv/GitHub/Colegio8_PicasyFijas",
+    "file": "/home/amirv/GitHub/Colegio8_PicasyFijas/BullsCows_Strategy/Bitfield_BullsCows_Strategy.c",
+    "output": "/home/amirv/GitHub/Colegio8_PicasyFijas/picasyfijas"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-c",
+      "-Wall",
+      "-Wextra",
+      "-Wshadow",
+      "-Wconversion",
+      "-Wpedantic",
+      "-Werror",
+      "-g",
+      "-fsanitize=address",
+      "-fsanitize=undefined",
+      "-fno-omit-frame-pointer",
+      "-o",
+      "picasyfijas",
+      "BullsCows_Strategy/Bucket_BullsCows_Strategy.c"
+    ],
+    "directory": "/home/amirv/GitHub/Colegio8_PicasyFijas",
+    "file": "/home/amirv/GitHub/Colegio8_PicasyFijas/BullsCows_Strategy/Bucket_BullsCows_Strategy.c",
+    "output": "/home/amirv/GitHub/Colegio8_PicasyFijas/picasyfijas"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-c",
+      "-Wall",
+      "-Wextra",
+      "-Wshadow",
+      "-Wconversion",
+      "-Wpedantic",
+      "-Werror",
+      "-g",
+      "-fsanitize=address",
+      "-fsanitize=undefined",
+      "-fno-omit-frame-pointer",
+      "-o",
+      "picasyfijas",
+      "BullsCows_Strategy/Graph_Matching_BullsCows_Strategy.c"
+    ],
+    "directory": "/home/amirv/GitHub/Colegio8_PicasyFijas",
+    "file": "/home/amirv/GitHub/Colegio8_PicasyFijas/BullsCows_Strategy/Graph_Matching_BullsCows_Strategy.c",
+    "output": "/home/amirv/GitHub/Colegio8_PicasyFijas/picasyfijas"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-c",
+      "-Wall",
+      "-Wextra",
+      "-Wshadow",
+      "-Wconversion",
+      "-Wpedantic",
+      "-Werror",
+      "-g",
+      "-fsanitize=address",
+      "-fsanitize=undefined",
+      "-fno-omit-frame-pointer",
+      "-o",
+      "picasyfijas",
+      "BullsCows_Strategy/Recursive_BullsCows_Strategy.c"
+    ],
+    "directory": "/home/amirv/GitHub/Colegio8_PicasyFijas",
+    "file": "/home/amirv/GitHub/Colegio8_PicasyFijas/BullsCows_Strategy/Recursive_BullsCows_Strategy.c",
+    "output": "/home/amirv/GitHub/Colegio8_PicasyFijas/picasyfijas"
+  }
+]
